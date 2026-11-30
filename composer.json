@@ -4,10 +4,11 @@
     "type": "library",
     "license": "MIT",
     "keywords": ["laravel", "livewire", "admin", "auth", "tailwind", "ui-kit"],
-    "homepage": "https://github.com/shipbytes/laravel-ui-kit",
+    "homepage": "https://shipbytes.dev/docs/laravel-ui-kit",
     "support": {
         "issues": "https://github.com/shipbytes/laravel-ui-kit/issues",
-        "source": "https://github.com/shipbytes/laravel-ui-kit"
+        "source": "https://github.com/shipbytes/laravel-ui-kit",
+        "docs": "https://shipbytes.dev/docs/laravel-ui-kit"
     },
     "authors": [
         {
